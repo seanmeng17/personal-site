@@ -8,6 +8,6 @@ ready: false
 description: "Simulated retinal lineage trees to test whether patterns of cell fates can distinguish competing models of progenitor competence."
 active_page: projects
 links:
-  - label: "Project report (PDF)"
+  - label: "Writeup"
     url: "/assets/documents/simulating-lineage-trees.pdf"
 ---
